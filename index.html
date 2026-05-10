@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Hyrox Trainer</title>
+  <meta name="description" content="A daily workout planner & tracker for preparing for a Hyrox race. Built for beginners." />
+  <meta name="theme-color" content="#0f1115" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23ff5a1f'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='system-ui' font-size='34' font-weight='800' fill='white'%3EH%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">H</div>
+      <div class="brand-text">
+        <div class="brand-title">Hyrox Trainer</div>
+        <div class="brand-sub" id="raceCountdown">Set a race date in Settings</div>
+      </div>
+    </div>
+    <nav class="tabs" id="tabs">
+      <button class="tab" data-view="today">Today</button>
+      <button class="tab" data-view="calendar">Calendar</button>
+      <button class="tab" data-view="library">Library</button>
+      <button class="tab" data-view="records">Records</button>
+      <button class="tab" data-view="settings">Settings</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- views injected here -->
+  </main>
+
+  <!-- Modal host -->
+  <div id="modalHost" class="modal-host hidden" role="dialog" aria-modal="true">
+    <div class="modal" id="modalContent"></div>
+  </div>
+
+  <!-- Toast host -->
+  <div id="toastHost" class="toast-host" aria-live="polite"></div>
+
+  <footer class="footer">
+    <span>Hyrox Trainer · local-first · your data stays in your browser</span>
+    <span><a href="#" id="exportLink">Export</a> · <a href="#" id="importLink">Import</a></span>
+  </footer>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/svg.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
